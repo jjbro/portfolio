@@ -6,7 +6,7 @@
     "location": "",
     "email": "irusmage@gmail.com",
     "phone": "010-4877-3223",
-    "totalExperience": "경력 17년 6개월",
+    "totalExperience": "경력 17년 11개월",
     "misc": ["F:Iarban"],
     "tags": [
       "React",
@@ -186,6 +186,13 @@
     }
   ],
   "experiences": [
+    {
+      "company": "(주)나인트리",
+      "role": "UI개발 & 웹퍼블리싱 리드",
+      "period": "2026.08 - 재직중",
+      "summary": "",
+      "highlights": []
+    },
     {
       "company": "(주)플라리움",
       "role": "UI개발 & 웹퍼블리싱 | 팀장",
